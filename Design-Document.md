@@ -45,7 +45,6 @@ New Post
      - New Posts
      - User Page
 
-​
 ## Week 5 - Finish Features
 - Create landing page
 - Order the personal page
@@ -57,6 +56,6 @@ New Post
 - Connect to domain and server
 
 ## If there's time
-- Feed with content from other users
-- Add search feature
-- Pages for each individual post
+- Create a feed with content from other users
+- Add a search feature
+- Create pages for each individual post
