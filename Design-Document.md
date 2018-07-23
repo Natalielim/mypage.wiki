@@ -10,16 +10,16 @@ A user opens the web app and they see a welcome page where they can create their
 # Technical
 
 ## Models
-Users
-Posts
+- Users
+- Posts
 ​
 ## Views
-Home 
-Log In
-New User
-Personal Page
-New Post 
-​
+- Home 
+- Log In
+- New User
+- Personal Page
+- New Post 
+ ​
 ## Routes
 Home
 - GET `/`
