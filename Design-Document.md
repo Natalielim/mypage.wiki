@@ -49,7 +49,7 @@ Users
      - New Posts
      - User Page
 - Add login/logout function
-- Display posts on personal account *Need help with this*
+- Display posts on personal account (*Need help with this*)
 
 ## Week 5 - Finish Features
 - Finish unfinished features
