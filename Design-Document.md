@@ -1,6 +1,6 @@
 # Personal
 Personal is a web app that allows users to upload any of their own content without the likes, followers, and pressure that social media brings.
-​
+
 ## Audience
 Anyone who would like to create their own cultivated page of content without the likes, followers, and pressure that social media brings. Content can include images, aesthetic colors, paragraphs, or even links to things they like.
 ​
@@ -39,20 +39,22 @@ New Post
 # Milestones
 ## Week 4 - Usable Build
 - Setup Database
-- New Users
-- New Posts
-- User Page
-- Optimize routes
+- Connect CSS and Bootstrap
+- Optimize routes for:
+     - New Users
+     - New Posts
+     - User Page
+
 ​
 ## Week 5 - Finish Features
-- Landing page
-- CSS/Bootstrap
-- Ordered home page
+- Create landing page
+- Order the personal page
+- Format with CSS and Bootstrap
 ​
 ## Week 6 - Polish
-- Formatting/style
+- Format pages (make them centered and balanced)
 - Try to break it
-- Connect to domain
+- Connect to domain and server
 
 ## If there's time
 - Feed with content from other users
