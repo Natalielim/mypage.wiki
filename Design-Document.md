@@ -1,8 +1,8 @@
 # Personal
-Personal is a web app that allows users to upload any of their own content without the pressure of likes, followers, and the pressure that social media brings.
+Personal is a web app that allows users to upload any of their own content without the likes, followers, and pressure that social media brings.
 ​
 ## Audience
-Anyone who would like to create their own cultivated page of content without the pressure of likes, followers, and the pressure that social media brings. Content can include images, aesthetic colors, paragraphs, or even links to things they like.
+Anyone who would like to create their own cultivated page of content without the likes, followers, and pressure that social media brings. Content can include images, aesthetic colors, paragraphs, or even links to things they like.
 ​
 ## Experience
 A user opens the web app and they see a welcome page where they can create their own account. They can then navigate to their own personal page where they can upload images or create text snippets which can be posted.
