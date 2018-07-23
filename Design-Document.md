@@ -1,27 +1,33 @@
 # Personal
-Personal is a web app that allows users to upload .
+Personal is a web app that allows users to upload any of their own content without the pressure of likes, followers, and the pressure that social media brings.
 ​
 ## Audience
 Anyone who would like to create their own cultivated page of content without the pressure of likes, followers, and the pressure that social media brings.
 ​
 ## Experience
-A user opens the web app and a dashboard of palettes appears. They can like others' palettes and share their own.
+A user opens the web app and they see a welcome page where they can create their own account. They can then navigate to their own personal page where they can upload images or create text snippets which can be posted.
 
 # Technical
 
 ## Models
+User
 Posts
 ​
 ## Views
 Home 
+Personal Page
 New Post 
 ​
 ## Routes
 Home
 - GET `/`
+
+Personal Page
+- GET `/: user id`
+
 New Post 
 - GET `/new`
-- POST `/:id`
+- POST `/: post id`
 
 ## Other
 - mongodb
@@ -29,23 +35,23 @@ New Post
 - bootstrap
 ​
 # Milestones
-## Tuesday/Wednesday - Usable Build
+## Week 4 - Usable Build
 - Home Page
 - New Posts
 - Setup Database
-- CSS/bootstrap
-- optimize routess
+- CSS/Bootstrap
+- Optimize routes
 ​
-## Thursday - Finish Features
-- hover hex
-- likes
-- scroll/landing page
-- bootstrap color picker??
-- ordered dashboard
-- test stuff
+## Week 5 - Finish Features
+- Scroll/landing page
+- Ordered home page
 ​
-## Friday - Polish
-- formatting/style
-- try to break it
-- logo?
-- domain?
+## Week 6 - Polish
+- Formatting/style
+- Try to break it
+- Connect to domain
+
+## If there's time
+- Feed with content from other users
+- Add search feature
+- Pages for each individual post
