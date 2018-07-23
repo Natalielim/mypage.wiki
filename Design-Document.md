@@ -15,6 +15,8 @@ Posts
 ​
 ## Views
 Home 
+Log In
+New User
 Personal Page
 New Post 
 ​
@@ -30,20 +32,21 @@ New Post
 - POST `/: post id`
 
 ## Other
-- mongodb
-- express
-- bootstrap
+- Mongo Database
+- Express
+- Bootstrap
 ​
 # Milestones
 ## Week 4 - Usable Build
-- Home Page
-- New Posts
 - Setup Database
-- CSS/Bootstrap
+- New Users
+- New Posts
+- User Page
 - Optimize routes
 ​
 ## Week 5 - Finish Features
-- Scroll/landing page
+- Landing page
+- CSS/Bootstrap
 - Ordered home page
 ​
 ## Week 6 - Polish
