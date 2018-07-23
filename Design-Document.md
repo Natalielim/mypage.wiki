@@ -44,18 +44,21 @@ New Post
      - New Users
      - New Posts
      - User Page
+- Add login/logout function
+- Display posts on personal account *Need help with this*
 
 ## Week 5 - Finish Features
+- Finish unfinished features
 - Create landing page
-- Order the personal page
-- Format with CSS and Bootstrap
+- Order the personal page (newest posts on top)
+- Format pages with CSS and Bootstrap
 ​
 ## Week 6 - Polish
-- Format pages (make them centered and balanced)
-- Try to break it
+- Finish formatting pages
+- Try to break it and find bugs
 - Connect to domain and server
 
 ## If there's time
-- Create a feed with content from other users
+- Create a feed with content from other users (Follow function?)
 - Add a search feature
 - Create pages for each individual post
