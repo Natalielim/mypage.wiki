@@ -1,1 +1,1 @@
-Welcome to the personal_webapp wiki!
+Welcome to the mypage wiki!
