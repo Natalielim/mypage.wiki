@@ -1,5 +1,5 @@
-# Personal
-Personal is a web app that allows users to upload their own photographs and writing to their personal page.
+# My Personal Project
+My Personal Project (title undecided) is a web app that allows users to upload their own photographs and writing to their personal page.
 
 ## Audience
 Anyone who would like to create their own cultivated page of content without the likes, followers, and pressure that social media brings. Content can include images, aesthetic colors, paragraphs, or even links to things they like.
