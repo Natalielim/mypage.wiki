@@ -25,15 +25,15 @@ Home
 - GET `/`
 
 Personal Page
-- GET `/user/:user-id`
+- GET `/users/:user-id`
 
 New Post 
-- GET `/user/:user-id/new`
-- POST `/user/:user-id/:post-id`
+- GET `/users/:user-id/new`
+- POST `/users/:user-id/:post-id`
 
 Users
 - GET `/login`
-- POST `/user/new`
+- POST `/users/new`
 
 ## Other
 - Mongo Database
