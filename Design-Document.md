@@ -33,6 +33,8 @@ New Post
 
 Users
 - GET `/login`
+- POST `/login`
+- GET `/logout`
 - POST `/users/new`
 
 ## Other
