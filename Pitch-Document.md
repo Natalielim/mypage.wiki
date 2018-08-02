@@ -1,4 +1,4 @@
-Elevator Pitch:
+##Elevator Pitch
 
 Portfolio is a website which easily allows people to upload and display work they are proud of.
 
@@ -9,7 +9,7 @@ Many portfolio creating websites are very complicated and hard to understand how
 With the simple and sleek interface, Portfolio is an easy way for a student to upload and display their projects.
 
 
-Regular Pitch:
+##Regular Pitch
 
 Creating a portfolio of your work is very labor intensive and overall a drag. With Portfolio, it’s easy to upload and show work you are proud of in an effective way. 
 
