@@ -21,7 +21,8 @@ My website would be specifically geared towards students. Professionals could de
 
 With the simple and sleek interface, Portfolio is an easy way for a student to upload and show their best work.
 
-—> why it’s easier to use than other portfolio creators
-—> elaborate on storage issues and technology
-—> css grid
-—> without the likes and pressures of social media
+#Updates
+— why it’s easier to use than other portfolio creators
+— elaborate on storage issues and technology
+— css grid
+— without the likes and pressures of social media
