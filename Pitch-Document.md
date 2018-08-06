@@ -13,9 +13,9 @@ With the simple and sleek interface, Portfolio is an easy way for a student to u
 
 Creating a portfolio of your work is very labor intensive and overall a drag. With Portfolio, it’s easy to upload and show work you are proud of in an effective way. 
 
-Portfolio is formatted like a micro blog. Unlike a resume builder, you can choose between uploading a folder of images, personal writing, or add links which will all be displayed on a personal website.
+Portfolio is formatted like a microblog. Unlike a resume builder where you can only upload text, with Portfolio you can choose between uploading an image, personal writing, or add links which will all be displayed on a personal website.
 
-Many portfolio creating websites are very complicated and hard to understand how to use. Additionally, with so many inputs and structure, the whole process of creating a portfolio can feel very overwhelming. 
+Other portfolio creating websites are very complicated and hard to understand how to use. Additionally, with so many inputs and structure, the whole process of creating a portfolio can feel very overwhelming.
 
 My website would be specifically geared towards students. Professionals could definitely use it as well, but as a student, I created it with myself and my classmates in mind. 
 
