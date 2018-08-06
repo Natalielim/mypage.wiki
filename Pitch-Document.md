@@ -26,3 +26,4 @@ With the simple and sleek interface, Portfolio is an easy way for a student to u
 - Elaborate on storage issues and technology
 - CSS grid
 - Without the likes and pressures of social media
+- Open with problem and then go to solution
