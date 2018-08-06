@@ -28,3 +28,4 @@ With the simple and sleek interface, Portfolio is an easy way for a student to u
 - Without the likes and pressures of social media
 - Open with problem and then go to solution
 - problems with linkedin
+- display the date
