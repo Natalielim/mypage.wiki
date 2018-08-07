@@ -1,31 +1,16 @@
-## Elevator Pitch
+## Pitch
 
-My Page is a website which easily allows people to upload and display work they are proud of.
+I think we all have a love/hate relationship with social media. 
 
-My website would be specifically geared towards students. Professionals could definitely use it as well, but as a student, I created it with myself and my classmates in mind.
+Whenever I find myself on Instagram, I always end up feeling bad. Whether it's the number of followers, or likes, or comments, I always feel like I fall short and that my "Instagram-game" is weak. On twitter, I didn't like that nobody really cared about what you wrote unless you are a celebrity. Facebook made me feel like my life wasn't "grand" or "fun" enough.
 
-Many portfolio creating websites are very complicated and hard to understand how to use. Additionally, the whole process of creating a portfolio can feel very overwhelming.
+Social media became a competition of likes, followers, or points.
+ 
+That's why I created my website (which as of now has no title). 
 
-With the simple and sleek interface, Portfolio is an easy way for a student to upload and display their projects.
+My website is a microblog creating website, but has a simple and sleek interface, so it's much easier to use than other micro-blog creating websites such as Tumblr. 
 
+On my website, users can choose to upload photos, writing, or links to articles or other websites onto their own personal page. (shareable link will be implemented today with help from Ferdinand). All of this content would be things that they thought were interesting, liked, or wanted to show others all without the pressure that social media brings.
 
-## Regular Pitch
+My website is geared towards teens, because I created with myself and my friends in mind.
 
-Creating a portfolio of your work is very labor intensive and overall a drag. With Portfolio, it’s easy to upload and show work you are proud of in an effective way. 
-
-Portfolio is formatted like a microblog. Unlike a resume builder where you can only upload text, with Portfolio you can choose between uploading an image, personal writing, or add links which will all be displayed on a personal website.
-
-Other portfolio creating websites are very complicated and hard to understand how to use. Additionally, with so many inputs and structure, the whole process of creating a portfolio can feel very overwhelming.
-
-My website would be specifically geared towards students. Professionals could definitely use it as well, but as a student, I created it with myself and my classmates in mind. 
-
-With the simple and sleek interface, Portfolio is an easy way for a student to upload and show their best work.
-
-## Updates
-- Why it’s easier to use than other portfolio creators
-- Elaborate on storage issues and technology
-- CSS grid
-- Without the likes and pressures of social media
-- Open with problem and then go to solution
-- problems with linkedin
-- display the date
