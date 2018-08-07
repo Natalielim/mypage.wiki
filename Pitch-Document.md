@@ -1,6 +1,6 @@
 ## Elevator Pitch
 
-Portfolio is a website which easily allows people to upload and display work they are proud of.
+My Page is a website which easily allows people to upload and display work they are proud of.
 
 My website would be specifically geared towards students. Professionals could definitely use it as well, but as a student, I created it with myself and my classmates in mind.
 
