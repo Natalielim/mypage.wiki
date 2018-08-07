@@ -4,7 +4,7 @@ I think we all have a love/hate relationship with social media.
 
 Whenever I find myself on Instagram, I always end up feeling bad. Whether it's the number of followers, or likes, or comments, I always feel like I fall short and that my "Instagram-game" is weak. On twitter, I didn't like that nobody really cared about what you wrote unless you are a celebrity. Facebook made me feel like my life wasn't "grand" or "fun" enough.
 
-Social media became a competition of likes, followers, or points.
+For me, social media became a competition of likes, followers, or points.
  
 That's why I created my website (which as of now has no title). 
 
